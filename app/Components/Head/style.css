@@ -1,0 +1,24 @@
+.background-image {
+    background-image: radial-gradient(circle 250px at 17% 50%, #18223f, #18181b);
+}
+
+.navbar li a::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 0;
+    bottom: 0;
+    left: 0;
+    background-color: #1d4ed8;
+    transition: all 0.3s ease;
+}
+
+.navbar li a:hover::after {
+    width: 100%;
+}
+
+.navbar li a {
+    position: relative;
+    padding-bottom: 0.75rem;
+    color: #fff;
+}
